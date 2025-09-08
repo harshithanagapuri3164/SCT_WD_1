@@ -1,0 +1,100 @@
+:root {
+  --grad1: #ff6f61;
+  --grad2: #ff9966;
+  --gradScrolled1: #ff4500;
+  --gradScrolled2: #ff6347;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  transition: background 0.3s ease;
+  background: linear-gradient(90deg, var(--grad1), var(--grad2));
+}
+
+.navbar.scrolled {
+  background: linear-gradient(90deg, var(--gradScrolled1), var(--gradScrolled2));
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.nav-links li a.active {
+  background: rgba(255, 255, 255, 0.3);
+  font-weight: bold;
+}
+
+.menu-icon {
+  display: none;
+  font-size: 24px;
+  color: white;
+  cursor: pointer;
+}
+
+/* ---------------- MOBILE ---------------- */
+@media (max-width: 768px) {
+  .menu-icon {
+    display: block;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 0;
+    right: -100%; /* hidden by default */
+    height: 100vh;
+    width: 70%;
+    max-width: 300px;
+    background: linear-gradient(180deg, var(--grad1), var(--grad2));
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    transition: right 0.3s ease;
+    z-index: 2000; /* above everything */
+  }
+
+  .nav-links.open {
+    right: 0; /* slide in */
+  }
+
+  .nav-links li a {
+    font-size: 1.2rem;
+    color: #fff;
+    width: 100%;
+    text-align: center;
+  }
+}

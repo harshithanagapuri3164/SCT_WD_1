@@ -36,3 +36,65 @@
     transform: rotate(360deg);
   }
 }
+
+
+/* Smooth scrolling for anchor links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom shadow for cards */
+.card-shadow {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Hover lift animation */
+.hover-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.hover-lift:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Navbar blur + sticky effect */
+.navbar-blur {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Gradient text (for headings) */
+.gradient-text {
+  background: linear-gradient(to right, #ff6a00, #ee0979, #4facfe, #00f2fe);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Button glow effect */
+.btn-glow {
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+.btn-glow:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 15px rgba(255, 200, 50, 0.8);
+}
+
+/* Contact form input focus */
+input:focus,
+textarea:focus {
+  outline: none;
+  border: 2px solid #6366f1; /* Indigo */
+  box-shadow: 0 0 8px rgba(99, 102, 241, 0.5);
+}
+
+/* Background animation (optional for Home section) */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+.animated-gradient {
+  background: linear-gradient(-45deg, #ff6a00, #ee0979, #4facfe, #00f2fe);
+  background-size: 300% 300%;
+  animation: gradientShift 12s ease infinite;
+}
