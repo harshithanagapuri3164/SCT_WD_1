@@ -1,7 +1,6 @@
 /* Hero Section */
 .about-hero {
   background: url("../assets/about.jpeg") no-repeat center center/cover; 
-   /* "../assets/about-bg.jpg" */
   height: 60vh;
   display: flex;
   align-items: center;
